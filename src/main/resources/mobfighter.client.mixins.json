@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.mobfighter.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "Camera25DMixin",
+    "PlayerEntityRendererMixin",
+    "LivingAnimationMixin",
+    "HideHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
